@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff9f4">
+<title>For Aziz, with all my love</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--wine:#7c2437;--rose:#bd6675;--ink:#402b30;--cream:#fff9f4;--gold:#c6a46a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 5%,#fff 0,#fff9f4 55%,#f8eee8 100%);color:var(--ink);font:400 17px/1.75 'DM Sans',system-ui,sans-serif;text-align:center}canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}section{display:none;max-width:520px;margin:auto;min-height:100svh;padding:42px 24px 36px;flex-direction:column;justify-content:center;align-items:center}section.on{display:flex;animation:in .65s ease both}@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.2;margin:0 0 16px;color:var(--wine)}h1{font-size:clamp(40px,11vw,58px)}h2{font-size:clamp(29px,8vw,38px)}p{max-width:430px;margin:8px 0 16px}.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:600}.rule{width:48px;height:1px;background:var(--gold);margin:9px auto 18px}img{display:block;width:min(100%,360px,48vh);aspect-ratio:4/5;object-fit:cover;border-radius:180px 180px 22px 22px;box-shadow:0 18px 45px #5e2b321f;margin:0 auto 24px;border:5px solid #fff}button{font:600 15px 'DM Sans',sans-serif;color:#fff;background:var(--wine);border:1px solid var(--wine);border-radius:40px;padding:13px 26px;cursor:pointer;transition:transform .2s,background .2s}button:hover{transform:translateY(-2px);background:#5c1828}button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.soft{background:transparent;color:var(--wine)}#hold{width:116px;height:116px;border-radius:50%;font-size:48px;margin:20px 0 8px;touch-action:none;transition:transform 1.4s,box-shadow 1.4s}#hold.p{transform:scale(1.18);box-shadow:0 0 0 16px #bd667522}#sky{position:relative;width:min(100%,390px);height:270px;margin:4px auto}#sky button{position:absolute;background:none;border:0;color:var(--rose);padding:8px;font-size:38px;line-height:1}#sky button:nth-child(3n){color:var(--gold)}#sky button.seen{opacity:.4;transform:scale(.85)}#msg{min-height:58px;max-width:400px;color:var(--wine)}.card{width:100%;margin:7px 0;background:#fffdfb;border:1px solid #eadbd2;border-radius:16px;padding:13px 16px;text-align:left}summary{cursor:pointer;color:var(--wine);font-weight:600}.card p{margin:12px 0 2px}small{color:#846f6f}#recap{gap:4px;justify-content:flex-start;padding-top:24px;padding-bottom:28px}#recap p{margin:3px 0 10px}#recap-stage{position:relative;width:min(100%,300px);height:min(32svh,260px);min-height:160px;flex:none;margin:8px auto 20px;display:grid;place-items:center;isolation:isolate}#recap-stage::before{content:"";position:absolute;inset:7% 5%;background-image:var(--memory-bg);background-size:cover;background-position:center;filter:blur(26px);opacity:.38;transform:scale(1.08);z-index:-1}#recap-current{width:auto;height:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;border:5px solid #fff;border-radius:150px 150px 22px 22px;box-shadow:0 18px 50px #5e2b3240;margin:0;opacity:1;transform:scale(1);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1);will-change:opacity,transform}#recap-current.changing{opacity:0;transform:scale(.94) rotate(-1deg)}#recap-stage.finished #recap-current{opacity:0;transform:scale(1.04)}#recap-progress{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);min-height:22px}#recap-next{display:inline-flex;flex:none;margin:0 auto 12px;position:relative;z-index:1}#end{position:relative}#end h1{font-size:clamp(38px,10vw,52px)}@media(max-height:700px){#recap{padding-top:16px}#recap-stage{height:min(30svh,240px);min-height:150px}#recap-current{border-radius:110px 110px 18px 18px}}.heart{color:var(--rose)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#recap-stage{display:flex;align-items:center;justify-content:center;overflow:visible;margin-bottom:12px}#recap-current{position:relative;display:block;height:100%;width:auto;max-height:100%;flex:none}#recap-actions{display:flex;position:relative;z-index:3;clear:both;flex:none;width:100%;justify-content:center;align-items:center;margin:24px auto 12px}#recap-next{position:static!important;display:inline-flex!important;transform:none;margin:0;}
+</style>
+</head>
+<body><canvas aria-hidden="true"></canvas>
+<section class="on">
+ <p class="eyebrow">A little love letter for the end of the year</p>
+ <h1>Aziz,<br>mein Leben</h1><div class="rule"></div>
+ <p>As this year comes to a close, I keep thinking about how lucky I am to have you beside me. This is a little reminder of all the reasons my heart chooses you.</p>
+ <button id="hold" aria-label="Hold to open my heart">♥</button>
+ <p class="eyebrow">Hold my heart to begin</p>
+</section>
+<section>
+ <p class="eyebrow">To my love</p><h2>My dearest person,</h2><div class="rule"></div>
+ <p>Every year gives us memories to keep, and you are my favourite part of every one. Thank you for being my comfort, my joy, and the person I want to share all the little moments with.</p>
+ <button class="go">Our 2026 recap</button>
+</section>
+<section id="recap">
+ <p class="eyebrow">A year of us</p><h2>Our 2026 memories</h2><div class="rule"></div>
+ <p id="recap-progress" aria-live="polite">Our memories are appearing…</p>
+ <div id="recap-stage"><img id="recap-current" alt="A memory of us in 2026"></div>
+ <div id="recap-actions"><button class="go" id="recap-next">Six little reasons ♥</button></div>
+</section>
+<section>
+ <p class="eyebrow">My heart has its reasons</p><h2>Six little reasons<br>why I love you</h2><div class="rule"></div>
+ <p>Touch each heart to open a reason. There will never be only six, but these are some of my favourites.</p>
+ <div id="sky"></div><p id="msg" aria-live="polite"></p><button class="go" id="last" hidden>One last note</button>
+</section>
+<section>
+ <p class="eyebrow">Whenever you need to hear it</p><h2>Open when…</h2>
+ <details class="card"><summary>…you miss me</summary><p>Remember that you are always close to my heart, even when we are apart. I am thinking of you and looking forward to being beside you again.</p></details>
+ <details class="card"><summary>…you have had a difficult day</summary><p>You do not have to pretend to be strong or to carry everything alone. I am here to listen, hold you close, and remind you how deeply you are loved.</p></details>
+ <details class="card"><summary>…you doubt yourself</summary><p>I see your strength, your intelligence, and the care you put into everything you do. I believe in you, always.</p></details>
+ <details class="card"><summary>…you need a reminder of us</summary><p>Think of all the little moments that brought us here. I would choose you through every season, every year, and every beginning.</p></details>
+ <button class="go" style="margin-top:18px">A promise for us</button>
+</section>
+<section><p class="eyebrow">For the year ahead</p><h2>A promise to you</h2><div class="rule"></div><p>As we welcome a new year, I promise to keep loving you with all my heart, hold your hand through hard days, and make sure to cherish every moment we have together.</p><p>May the coming year bring us closer, fill our days with happiness, and give us many more reasons to smile.</p><button class="go">One last thing</button></section>
+<section id="end"><p class="eyebrow">A new year, and still</p><h1>My heart is yours</h1><div class="rule"></div><p>Thank you for being my favourite part of this year. Whatever the next one brings, I want to meet it with you, one day and one memory at a time.</p><p>I love you, Habibi. Today, next year, and in all the years to come. <span class="heart">♥</span></p><button id="yes">Always yours ♥</button></section>
+<script>
+const $=s=>document.querySelector(s),S=[...document.querySelectorAll('section')];let n=0,t;
+const next=()=>{S[n].classList.remove('on');S[++n].classList.add('on');scrollTo(0,0)};
+document.querySelectorAll('.go').forEach(b=>b.onclick=next);
+const h=$('#hold'),down=()=>{if(n||t)return;h.classList.add('p');t=setTimeout(next,1400)},up=()=>{clearTimeout(t);t=0;h.classList.remove('p')};
+h.onpointerdown=down;h.onpointerup=h.onpointercancel=h.onpointerleave=up;h.oncontextmenu=e=>e.preventDefault();h.onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&!n){e.preventDefault();next()}};
+const why=[
+ 'I could fall for your smile every day.',
+ 'One look from you says everything.',
+ 'I love the way you see the world.',
+ 'Talking with you is one of my favourite things.',
+ 'In your love, I’ve found my safe place.',
+ 'Your gentle heart makes me love you more.'
+];let seen=0;
+[[8,12],[60,4],[36,34],[72,44],[10,62],[48,70]].forEach(([x,y],i)=>{const b=document.createElement('button');b.textContent='♥';b.setAttribute('aria-label','Reason '+(i+1));b.style.left=x+'%';b.style.top=y+'%';b.onclick=()=>{$('#msg').textContent=why[i];if(!b.classList.contains('seen')){b.classList.add('seen');if(++seen===6)$('#last').hidden=false}};$('#sky').append(b)});
+const memories=[
+ 'our-moments/photo1.jpeg','our-moments/photo2.jpeg','our-moments/photo3.jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-27%20at%2013.42.36.jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-27%20at%2013.42.36%20(1).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-27%20at%2013.42.36%20(2).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.09.jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.09%20(1).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10.jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(1).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(2).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(3).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(4).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(5).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(6).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(7).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(8).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(9).jpeg',
+ 'our-moments/WhatsApp%20Image%202026-12-28%20at%2023.56.10%20(10).jpeg'
+];const recapNext=$('#recap-next');let recapStarted=false;
+const revealMemories=()=>{if(recapStarted)return;recapStarted=true;const current=$('#recap-current'),stage=$('#recap-stage');let i=0;const setMemory=()=>{current.src=memories[i];stage.style.setProperty('--memory-bg',`url("${memories[i]}")`);$('#recap-progress').textContent='Little moments, forever ♥'};setMemory();const advance=()=>{if(i<memories.length-1){current.classList.add('changing');setTimeout(()=>{i++;setMemory();current.classList.remove('changing');setTimeout(advance,800)},650);return}$('#recap-progress').textContent='Every moment with you, a little forever ♥';recapNext.textContent='Six little reasons ♥'};setTimeout(advance,1800)};
+const recapSection=$('#recap');new MutationObserver(()=>{if(recapSection.classList.contains('on'))revealMemories()}).observe(recapSection,{attributes:true,attributeFilter:['class']});
+const c=$('canvas'),g=c.getContext('2d');let P=[],run=0;const resize=()=>{c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;g.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)};resize();addEventListener('resize',resize);
+const draw=()=>{g.clearRect(0,0,innerWidth,innerHeight);P=P.filter(p=>p.l-->0);P.forEach(p=>{p.x+=p.u;p.y+=p.v;p.v+=.04;g.globalAlpha=p.l/70;g.fillStyle=p.c;g.fillRect(p.x,p.y,3,3)});g.globalAlpha=1;run=P.length?requestAnimationFrame(draw):0};
+const boom=()=>{const x=Math.random()*innerWidth,y=Math.random()*innerHeight*.55,col=['#7c2437','#c6a46a','#bd6675'][Math.random()*3|0];for(let i=0;i<60;i++){const a=i/60*6.283,s=1+Math.random()*3;P.push({x,y,u:Math.cos(a)*s,v:Math.sin(a)*s,l:70,c:col})}if(!run)draw()};$('#yes').onclick=()=>{for(let i=0;i<8;i++)setTimeout(boom,i*350)};
+</script></body></html>
